@@ -101,7 +101,6 @@ For better performance, especially in live markets:
 - **Spread and Commissions Optimization:** Focus on integrating more advanced spread monitoring, such as adaptive deltas based on broker-specific costs. High spreads from native brokers can significantly impact profitability—test with multiple brokers to find low-spread options.
 - **Direct Market Access (DMA) Refactoring:** Refactor the bot to support DMA brokers (e.g., via FIX API or custom integrations) instead of relying on MT5's broker bridge. Native broker spreads often "kill" strategies in live trading due to markups; DMA can provide tighter spreads and faster execution.
 - **Additional Enhancements:**
-  - Add volatility filters (e.g., using ATR) to adjust deltas dynamically.
   - Implement news event avoidance to skip high-impact periods.
   - Enhance lot sizing with compounding or martingale options (with caution).
   - Integrate machine learning for predicting optimal entry distances.
